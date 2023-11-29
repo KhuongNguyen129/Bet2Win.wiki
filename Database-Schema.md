@@ -1,17 +1,20 @@
-![](https://media.discordapp.net/attachments/1110721109076221993/1179476189300150343/image.png?ex=6579ebcd&is=656776cd&hm=43e7b0c277071fd9cb0e21d7dd6debcc26338bf024833c2df8b7e1f1c38bda95&=&width=1706&height=1036)
-
+![](https://cdn.discordapp.com/attachments/1110721109076221993/1179527482538471424/image.png?ex=657a1b92&is=6567a692&hm=78a5fe60fae2bf3a2f2db4d4c238891334eaa515b63ee631abc0f35a17233825&)
 
 ```
 Table games {
   id integer [primary key]
-  name String
-  description String
-  spread Decimal
+  time datetime
+  team_1 String
+  team_2 String
+  spread_1 Decimal
+  spread_2 Decimal
   total Decimal
-  moneyline Integer
+  money_line_1 Integer
+  money_line_2 Integer
   owner Boolean
-  min_bet DECIMAL(10, 2)
-  max_bet DECIMAL(10, 2)
+  active Boolean
+  result String
+  bet DECIMAL(10, 2)
 }
 
 Table users {
@@ -31,4 +34,22 @@ Table bets {
   outcome Boolean
   created_at timestamp
 }
+
+Table teams {
+  id Integer [primary key]
+  name String
+  logo String
+  state String
+}
+
+
+Ref: "users"."id" < "bets"."user_id"
+
+Ref: "games"."id" < "bets"."game_id"
+
+Ref: "users"."id" < "games"."owner"
+
+Ref: "teams"."id" < "games"."team_1"
+
+Ref: "teams"."id" < "games"."team_2"
 ```
