@@ -48,6 +48,7 @@
    * When I'm on the /game/current pages:
       * I can click "Delete" to permanently delete a product I have listed.
 
+# Bets
 * Create Bets
    * Create bet for a specific game
       * As a logged in user, I want to be able to create a bets on a specific game.
