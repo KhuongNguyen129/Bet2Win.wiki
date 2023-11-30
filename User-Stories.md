@@ -41,12 +41,12 @@
 * Updating Game
    * As a logged in user with the game owner status, I want to be able to edit my game.
    * When I'm on the /game/current pages:
-      * I can click "update" to make changes to the products I have listed.
+      * I can click "update" to make changes to the games I have listed.
 
 * Deleting Game
    * As a logged in user with the game owner status, I want to be able to delete my game by clicking a Delete button.
    * When I'm on the /game/current pages:
-      * I can click "Delete" to permanently delete a product I have listed.
+      * I can click "Delete" to permanently delete a games I have listed.
 
 # Bets
 * Create Bets
@@ -70,3 +70,52 @@
 * Deleting a bet for a specific game
    * As a logged in user that has bet and when I'm on the /games/:id pages:
       * I can click "Delete" button to delete a bet I have posted.
+
+# Comments
+* Create comments
+   * As a logged in user, I want to be able to create a comment on a specific game.
+   * When I'm on the /games/:id page:
+      * I would like to be able to leave a feedback so that others may be able to see how is this game be.
+
+* Viewing all comments
+   * As a logged in or logged out user, I want to be able to view all the comment for a specific game.
+   * When I'm on the /games/:id page:
+      * I can view up to the 5 most recent comments, so that I can decide if I want to watch this game.
+
+* Updating a comments
+   * As a logged in user that has left a comment for a game, I want to be able to edit my comment by clicking an Edit button.
+   * When I'm on the /games/:id pages:
+      * I can click "Edit" to make permanent changes to the comment I have posted.
+
+* Deleting a comment
+   * As a logged in user that has left a comment for a game, I want to be able to delete my comments by clicking a Delete button.
+   * When I'm on the /games/:id pages:
+      I can click "Delete" button to permanently delete a comments I have posted.
+
+# Favorite_team
+
+* Create a favorite team
+   * As a logged in, I want to be able to create a list of favorite team.
+      * I would like to be able to enter team name, node user_id on a clearly laid out form, so that my favorite games will show up.
+
+* Viewing all the favorite team games
+   * As a logged in, I want to be able to view a selection of all the favorite games that I created.
+   * When I'm on the /favorite_team page:
+      * I can view the content of the favorite team game
+
+* Updating a favorite team
+   * As a logged in, I want to be able to edit node for my favorite team.
+   * When I'm on the /favorite_team/current pages:
+      * I can click "update" to make changes to the node of my favorite team.
+
+* Deleting a favorite team
+   * As a logged in user, I want to be able to delete my favorite team by clicking a Delete button.
+   * When I'm on the /game/current pages:
+      * I can click "Delete" to permanently delete a favorite team I have listed.
+
+# Search
+   * I want to search for team based on certain criteria, so that I can quickly find that team information.
+
+
+# user_profile
+   * Able to log in with google account
