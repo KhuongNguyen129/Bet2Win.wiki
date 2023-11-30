@@ -38,12 +38,12 @@
    * When I'm on the /games/:id page:
       * I can view the content of the specific game
 
-* Updating Product
+* Updating Game
    * As a logged in user with the game owner status, I want to be able to edit my game.
    * When I'm on the /game/current pages:
       * I can click "update" to make changes to the products I have listed.
 
-* Deleting Product
+* Deleting Game
    * As a logged in user with the game owner status, I want to be able to delete my game by clicking a Delete button.
    * When I'm on the /game/current pages:
       * I can click "Delete" to permanently delete a product I have listed.
